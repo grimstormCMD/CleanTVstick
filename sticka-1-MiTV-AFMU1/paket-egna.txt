@@ -1,0 +1,5 @@
+package:se.tv4.tv4playtab
+package:com.wbd.stream
+package:se.svt.android.svtplay
+package:com.disney.disneyplus
+package:com.viaplay.android
