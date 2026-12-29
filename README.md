@@ -5,6 +5,7 @@ Rensar Xiaomi TV-stickor från onödiga appar med ADB över wifi från Windows, 
 ## Resultat
 
 - [Sticka 1: MiTV-AFMU1, Google TV 14](sticka-1-MiTV-AFMU1/RESULTAT.md): tio paket avstängda.
+- [Sticka 2: MiTV-AFMU1, Google TV 14](sticka-2-MiTV-AFMU1/RESULTAT.md): samma tio paket avstängda.
 
 ## Så här gör du
 
@@ -26,7 +27,7 @@ Rensar Xiaomi TV-stickor från onödiga appar med ADB över wifi från Windows, 
 
 ## Ångra
 
-`angra.ps1` slår på de tio paketen från sticka 1. Det är testat mot en simulerad ADB, men inte kört mot en riktig sticka.
+`angra.ps1` slår på de tio paketen som stängdes av på båda stickorna. Det är testat mot en simulerad ADB, men inte kört mot en riktig sticka.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\angra.ps1 -Ip 192.168.1.50
